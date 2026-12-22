@@ -71,3 +71,7 @@
 {"timestamp": "2026-12-15T22:15:39", "gid": "07de384e-f069-410e-8dee-b8637c251632", "stage": "process_case", "error": "Page.wait_for_load_state: Timeout 40000ms exceeded."}
 {"timestamp": "2026-12-15T22:16:37", "gid": "3d4b65a8-6324-469f-ab06-65a5fa007a12", "stage": "process_case", "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://ecase.justice.bg/Case/CaseDetail/3d4b65a8-6324-469f-ab06-65a5fa007a12\", waiting until \"domcontentloaded\"\n"}
 {"timestamp": "2026-12-15T22:17:36", "gid": "3ae3f55c-3aba-4cae-a444-65bcd8963bbe", "stage": "process_case", "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://ecase.justice.bg/Case/CaseDetail/3ae3f55c-3aba-4cae-a444-65bcd8963bbe\", waiting until \"domcontentloaded\"\n"}
+{"timestamp": "2026-12-22T00:20:25", "gid": "fc47690e-bd84-4457-8c8f-4434e86fd93c", "stage": "process_case", "error": "Case link disappeared from current master page"}
+{"timestamp": "2026-12-22T00:20:28", "gid": "7fb85e90-6c1b-4e44-904a-8e9c1b0b0e30", "stage": "process_case", "error": "Case link disappeared from current master page"}
+{"timestamp": "2026-12-22T00:20:32", "gid": "201d46d1-24d2-4a59-830b-40123f7c5b09", "stage": "process_case", "error": "Case link disappeared from current master page"}
+{"timestamp": "2026-12-22T00:20:35", "gid": "6428e4ec-5322-46d8-b3bd-23ab40eb06dd", "stage": "process_case", "error": "Case link disappeared from current master page"}
